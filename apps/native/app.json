@@ -1,0 +1,17 @@
+{
+	"expo": {
+		"scheme": "iqra",
+		"userInterfaceStyle": "automatic",
+		"orientation": "default",
+		"web": {
+			"bundler": "metro"
+		},
+		"name": "iqra",
+		"slug": "iqra",
+		"plugins": ["expo-font"],
+		"experiments": {
+			"typedRoutes": true,
+			"reactCompiler": true
+		}
+	}
+}
